@@ -7,8 +7,8 @@ https://stackoverflow.com/questions/34817617/should-jwt-be-stored-in-localstorag
 * Single Page Application (SPA)     
 ***Cookie***
 * Mobile    
-***Android SharedPreference***
-***IOS KeyChain/UserDefault
+***Android SharedPreference***    
+***IOS KeyChain/UserDefault***    
 * Weapp and likewise app    
 ***localStorage***   
 (Yes, localStorage. But we can do it with `weapp-cookie` to keep aligned with the operations in `SPA`)
